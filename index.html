@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gordon Tan</title>
+  <meta name="description" content="Gordon Tan, final-year Engineering Science student at the University of Toronto. Research in spatial intelligence for aerial robots.">
+
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&amp;family=Geist+Mono:wght@400..500&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Tick strip down the left edge; the darker band follows the section being read (js/main.js) -->
+  <div class="edge" aria-hidden="true"><span class="edge__now"></span></div>
+
+  <div class="top-band">
+    <div class="contours" aria-hidden="true"></div>
+    <div class="container">
+
+      <header class="site-header">
+        <a class="site-header__home" href="#top">Gordon Tan</a>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="#experience">Experience</a>
+          <a href="#publications">Publications</a>
+          <a href="#off-the-clock">Off the clock</a>
+          <!-- TODO: link the CV once it is up -->
+          <a class="site-nav__cv" href="#">CV</a>
+        </nav>
+      </header>
+
+      <section id="top" class="hero">
+        <h1 class="hero__name"><span>Gordon Tan</span></h1>
+        <p class="hero__role">Final year Engineering Science student at the <a href="https://www.utoronto.ca/">University of Toronto</a></p>
+
+        <div class="hero__body">
+          <figure class="hero__portrait">
+            <img src="images/portrait.jpg" width="1828" height="2285" alt="Gordon Tan on a forest trail">
+          </figure>
+
+          <div class="hero__text">
+            <div class="hero__bio">
+              <p>Hi, I’m Gordon! My research interests lie in <strong>spatial intelligence</strong> for aerial robots. The goal of my work is autonomous robots that are not confined to predefined environments and can be trusted when conditions change. I’m particularly interested in how a robot’s foundation models can recognize when they may be wrong, and how that should shape what the robot does.</p>
+              <p>I’m currently at the Vector Institute with <a href="https://timrudner.com/">Prof.&nbsp;Tim G.&nbsp;J. Rudner</a>, studying how language models express uncertainty. Previously, I was fortunate to work at Huawei Noah’s Ark Lab&nbsp;on the Autonomous Driving and Spatial Intelligence team, with <a href="https://binbin-xu.github.io/">Dr.&nbsp;Binbin Xu</a>,&nbsp;and at TU Munich with <a href="https://www.dynsyslab.org/prof-angela-schoellig/">Prof.&nbsp;Angela Schoellig</a>&nbsp;at the Learning Systems and Robotics Lab (<span class="ac">LSY</span>).</p>
+            </div>
+
+            <!-- Shown on paper only, in place of the links below -->
+            <p class="print-contact">gordon.tan@mail.utoronto.ca &nbsp;|&nbsp; gordontan.io &nbsp;|&nbsp; github.com/derpysquid10 &nbsp;|&nbsp; linkedin.com/in/gordon-tan04</p>
+
+            <div class="hero__links">
+              <a href="mailto:gordon.tan@mail.utoronto.ca">Email</a>
+              <!-- TODO: Google Scholar profile and CV links -->
+              <a href="#">Google Scholar</a>
+              <a href="https://github.com/derpysquid10">GitHub</a>
+              <a href="https://www.linkedin.com/in/gordon-tan04/">LinkedIn</a>
+              <a href="#">CV</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <main class="container">
+
+    <section id="experience" class="section" aria-labelledby="exp-h">
+      <h2 id="exp-h" class="section__title">Experience</h2>
+      <p class="section__rule" aria-hidden="true">43°40′N</p>
+
+      <!-- Each entry starts with a route marker: the aircraft sits on the current one, dots mark the ones behind it -->
+      <ul class="entries">
+        <li class="entry">
+          <span class="wpt wpt--now" aria-hidden="true"><svg width="15" height="16" viewBox="0 0 15 16" fill="none"><path d="M0 -6.8C0.9 -6.8 1.2 -5.6 1.2 -4.4V-3.2H6.6Q7.2 -3.2 7.2 -2.6V-0.9Q7.2 -0.3 6.6 -0.3H1.2L0.8 3.9H2.7Q3.1 3.9 3.1 4.3V5.6Q3.1 6 2.7 6H-2.7Q-3.1 6 -3.1 5.6V4.3Q-3.1 3.9 -2.7 3.9H-0.8L-1.2 -0.3H-6.6Q-7.2 -0.3 -7.2 -0.9V-2.6Q-7.2 -3.2 -6.6 -3.2H-1.2V-4.4C-1.2 -5.6 -0.9 -6.8 0 -6.8Z" transform="translate(7.5 8)" fill="currentColor"/></svg></span>
+          <span class="entry__date">2026–now</span>
+          <div class="entry__body">
+            <span class="entry__title">Vector Institute</span>
+            <span class="entry__role">Thesis student, AI safety and alignment, with <a href="https://timrudner.com/">Prof.&nbsp;Tim G.&nbsp;J. Rudner</a></span>
+          </div>
+        </li>
+
+        <li class="entry">
+          <span class="wpt" aria-hidden="true"><svg width="15" height="16" viewBox="0 0 15 16" fill="none"><circle cx="7.5" cy="8" r="2.7" fill="currentColor"/></svg></span>
+          <span class="entry__date">2025–26</span>
+          <div class="entry__body">
+            <span class="entry__title">Huawei Noah’s Ark Lab</span>
+            <span class="entry__role">Research intern, Spatial AI and Autonomous Driving, with <a href="https://binbin-xu.github.io/">Dr.&nbsp;Binbin Xu</a></span>
+            <span class="entry__note">Feed-forward 3D reconstruction; UniScale, <span class="ac">IROS</span> 2026</span>
+          </div>
+        </li>
+
+        <li class="entry">
+          <span class="wpt" aria-hidden="true"><svg width="15" height="16" viewBox="0 0 15 16" fill="none"><circle cx="7.5" cy="8" r="2.7" fill="currentColor"/></svg></span>
+          <span class="entry__date">2024</span>
+          <div class="entry__body">
+            <span class="entry__title">TU Munich, Learning Systems and Robotics Lab</span>
+            <span class="entry__role">Undergraduate researcher, with <a href="https://www.dynsyslab.org/prof-angela-schoellig/">Prof.&nbsp;Angela Schoellig</a></span>
+            <span class="entry__note">Vision-language-action models on a Stretch 3 mobile manipulator</span>
+          </div>
+        </li>
+
+        <li class="entry">
+          <span class="wpt wpt--last" aria-hidden="true"><svg width="15" height="16" viewBox="0 0 15 16" fill="none"><circle cx="7.5" cy="8" r="2.7" fill="currentColor"/></svg></span>
+          <span class="entry__date">2023</span>
+          <div class="entry__body">
+            <span class="entry__title">University of Toronto, Hub for Advancing Buildings</span>
+            <span class="entry__role">Undergraduate researcher, with <a href="https://hab.civmin.utoronto.ca/people/dr-sarah-haines/">Prof.&nbsp;Sarah Haines</a></span>
+            <span class="entry__note">Indoor microbiology: fungal mycotoxins and DNA in indoor dust</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="education" class="section" aria-labelledby="edu-h">
+      <h2 id="edu-h" class="section__title">Education</h2>
+      <p class="section__rule" aria-hidden="true">43°39′N</p>
+
+      <ul class="entries">
+        <li class="entry">
+          <span class="wpt wpt--solo" aria-hidden="true"><svg width="15" height="20" viewBox="0 0 15 20" fill="none"><rect x="4.3" y="0.5" width="6.4" height="19" rx="0.8" fill="#111314"/><path d="M7.5 3.2v2.8M7.5 8.6v2.8M7.5 14v2.8" stroke="#FFFFFF" stroke-width="0.9"/></svg></span>
+          <span class="entry__date">2022–27</span>
+          <div class="entry__body">
+            <span class="entry__title">University of Toronto</span>
+            <span class="entry__role">BASc, Engineering Science, Machine Intelligence major</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="publications" class="section" aria-labelledby="pub-h">
+      <h2 id="pub-h" class="section__title">Publications</h2>
+      <p class="section__rule" aria-hidden="true">43°38′N</p>
+
+      <article class="pub">
+        <img class="pub__figure" src="images/uniscale-teaser.png" width="354" height="266" loading="lazy" decoding="async" alt="UniScale reconstruction of a desk scene from eight views">
+        <div class="pub__body">
+          <h3 class="pub__title">UniScale: Unified Scale-Aware 3D Reconstruction for Multi-View Understanding via Prior Injection for Robotic Perception</h3>
+          <p class="pub__authors">Mohammad Mahdavian*, <b class="pub__me">Gordon Tan*</b>, Binbin Xu, Yuan Ren, Dongfeng Bai, Bingbing Liu</p>
+          <p class="pub__venue"><span class="ac">IEEE/RSJ</span> International Conference on Intelligent Robots and Systems (<span class="ac">IROS</span>), 2026</p>
+          <div class="pub__links">
+            <a href="https://arxiv.org/abs/2602.23224"><span class="pill">PAPER</span></a>
+            <a href="https://mmahdavian.github.io/uniscale/"><span class="pill">PROJECT</span></a>
+            <!-- Copies the entry below to the clipboard (js/main.js) -->
+            <button type="button" class="bib-button"><span class="pill bib-label">BIB</span></button>
+            <pre class="bib-src" aria-hidden="true">@inproceedings{mahdavian2026uniscale,
+  title = {{UniScale}: Unified Scale-Aware {3D} Reconstruction for Multi-View Understanding via Prior Injection for Robotic Perception},
+  author = {Mahdavian, Mohammad and Tan, Gordon and Xu, Binbin and Ren, Yuan and Bai, Dongfeng and Liu, Bingbing},
+  booktitle = {2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  year = {2026},
+  eprint = {2602.23224},
+  archivePrefix = {arXiv}
+}</pre>
+          </div>
+        </div>
+      </article>
+      <p class="pub-note">* Equal contribution</p>
+    </section>
+
+    <!-- The four columns do not link anywhere yet: the hobby pages are not built. The photo still drifts under the pointer (js/main.js). -->
+    <section id="off-the-clock" class="section" aria-labelledby="otc-h">
+      <h2 id="otc-h" class="section__title">Off the clock</h2>
+      <p class="section__rule" aria-hidden="true">43°37′N</p>
+
+      <div class="grid">
+        <div class="grid__item">
+          <img class="grid__number" src="images/icons/01-cycling.svg" width="62" height="36" alt="01">
+          <div class="grid__imagewrap">
+            <figure class="grid__image">
+              <img src="images/off-the-clock/cycling.png" width="540" height="1080" loading="lazy" decoding="async" alt="Cyclist on a lakeside path, seen from behind">
+            </figure>
+          </div>
+          <span class="grid__title">Cycling</span>
+        </div>
+
+        <div class="grid__item">
+          <img class="grid__number" src="images/icons/02-flying.svg" width="46" height="36" alt="02">
+          <div class="grid__imagewrap">
+            <figure class="grid__image">
+              <img src="images/off-the-clock/flying.jpg" width="1134" height="2268" loading="lazy" decoding="async" alt="Cessna nose and propeller over a flooded apron">
+            </figure>
+          </div>
+          <span class="grid__title">Flying</span>
+        </div>
+
+        <div class="grid__item">
+          <img class="grid__number" src="images/icons/03-piano.svg" width="44" height="36" alt="03">
+          <div class="grid__imagewrap">
+            <figure class="grid__image">
+              <img src="images/off-the-clock/piano.jpg" width="1200" height="2400" loading="lazy" decoding="async" alt="Grand piano alone on a concert hall stage">
+            </figure>
+          </div>
+          <span class="grid__title">Piano</span>
+        </div>
+
+        <div class="grid__item">
+          <img class="grid__number" src="images/icons/04-travelling.svg" width="30" height="36" alt="04">
+          <div class="grid__imagewrap">
+            <figure class="grid__image">
+              <img src="images/off-the-clock/travelling.jpg" width="1350" height="2700" loading="lazy" decoding="async" alt="Sandstone pillar rising into mist at Zhangjiajie">
+            </figure>
+          </div>
+          <span class="grid__title">Travelling</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Last updated December 2026</span>
+    </div>
+  </footer>
+
+</body>
+</html>
